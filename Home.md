@@ -6,7 +6,9 @@ I've been working on this idea for about [25 years](https://web.archive.org/web/
 
 From there the idea went to "Why focus only on movies? Ask about all sorts of things!"
 
-I build software for a living, but I also write software for fun. This idea has been an ongoing project for going on two decades now. Similarity launched a couple times, but it was never quite right. _Maybe_ this time will be different. I want to bring something to the world that is (IMO) more interesting than "swipe left/swipe right".
+I build software for a living, but I also write software for fun. This idea has been an ongoing project for going on two decades now. Similarity launched a couple times, but it was never quite right. _Maybe_ this time will be different. 
+
+I want to bring something to the world that is (IMO) more interesting than "swipe left/swipe right".
 
 ## Mini FAQ
 
