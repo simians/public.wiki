@@ -14,7 +14,7 @@ I want to bring something to the world that is (IMO) more interesting than "swip
 
 ### Is this a dating site?
 
-Maybe! It's a "let humans find other humans" site. I'm in my 50s and married but I'm still an extrovert so the "find people interested in new friends" aspect is not just accidental. But yeah, Similarity is what I would have wanted twenty years ago.
+Maybe! It's a "let humans find other humans" site. I'm in my 50s and married but I'm an extrovert so the "find people interested in new friends" aspect is not just an afterthought. But yeah, Similarity is what I would have wanted twenty years ago.
 
 ### So, like OkCupid?
 
@@ -32,7 +32,7 @@ I'm hoping that all the other socio-political questions will match you to compat
 
 ### Is this free?
 
-It's free-as-in-beer. The system is engineered to run without my attention and scale cheaply. I can afford to keep it going out of pocket for any likely number of users. There are no salaries to pay or VC investors to mollify.
+Yes. The system is engineered to run without my attention and scale cheaply. I can afford to keep it going out of pocket for any likely number of users. There are no salaries to pay or VC investors to mollify.
 
 I have ideas for how to pay the internet bill if it ever becomes a problem, but they won't be the usual things dating sites do.
 
