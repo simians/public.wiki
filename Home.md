@@ -24,7 +24,7 @@ I have the utmost respect for the old OkCupid, and even went on a couple dates t
 
 You don't have to; you can pick and choose what you want to make similar. There must be _something_. The core idea is a "search engine for humans, based on personality".
 
-### I don't see a gender for me
+### I don't see a gender for me?
 
 Do you identify as a woman? Pick woman. Do you identify as a man? Pick man.
 
