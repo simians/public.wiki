@@ -4,7 +4,7 @@ Here's how it works:
 
 * I'm not going to sell your data. I'm in the database too.
 * You can delete your account (there is a button). You get 7 days to change your mind, then your data is permanently and irrevocably wiped from the database.
-* Message history belongs to both the sender and the recipient (like email). It's deleted when both parties delete their account.
+* Message history belongs to both the sender and the recipient (like email). It's deleted if/when both parties delete their account.
 * Whole-database backups are kept for a to-be-determined set of time, but rotated out on a schedule.
 * Unstructured debugging logs are kept around for 60 days.
 
