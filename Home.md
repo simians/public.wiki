@@ -1,4 +1,4 @@
-# Similarity
+# What is similarity.com?
 
 Hi, my name is [Jeff](https://github.com/stickfigure). I'm a "classically trained programmer" and this is my hobby.
 
