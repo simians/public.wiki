@@ -14,7 +14,7 @@ I want to bring something to the world that is (IMO) more interesting than "swip
 
 ### Is this a dating site?
 
-Maybe! It's a "let humans find other humans" site. I'm in my 50s and married but I'm an extrovert so the "find people interested in new friends" aspect is not just an afterthought. But yeah, Similarity is what I would have wanted twenty years ago.
+Maybe! It's a "let humans find other humans" site. I'm in my 50s and happily married but I'm an extrovert so the "find people interested in new friends" aspect is not just an afterthought. But yeah, Similarity is what I would have wanted twenty years ago.
 
 ### So, like OkCupid?
 
