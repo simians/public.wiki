@@ -1,6 +1,6 @@
 # Similarity
 
-Hi, my name is [Jeff](https://github.com/stickfigure) and this is my hobby.
+Hi, my name is [Jeff](https://github.com/stickfigure). I'm a "classically trained programmer" and this is my hobby.
 
 I've been working on this idea for about [25 years](https://web.archive.org/web/20010723023420/http://www.similarity.com/). It was initially inspired by a website in the late 90s called [moviecritic.com](https://web.archive.org/web/19970414155329/http://moviecritic.com/), which asked you to rate movies and used [collaborative filtering](https://en.wikipedia.org/wiki/Collaborative_filtering) technology to suggest new movies you might like. I wondered, what if you just matched the people with the same movie taste together? What else would they have in common?
 
