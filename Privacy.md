@@ -20,7 +20,7 @@ Other people see "This profile is unavailable."
 
 ### I'm being harassed, what should I do?
 
-Press the "Report profile" button. Block them too.
+Press the "Report profile" button.
 
 ### Can other users see my answers?
 
