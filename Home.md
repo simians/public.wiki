@@ -2,13 +2,11 @@
 
 Hi, my name is [Jeff](https://github.com/stickfigure). I'm a "classically trained programmer" and this is my hobby.
 
-I've been working on this idea for about [25 years](https://web.archive.org/web/20010723023420/http://www.similarity.com/). It was initially inspired by a website in the late 90s called [moviecritic.com](https://web.archive.org/web/19970414155329/http://moviecritic.com/), which asked you to rate movies and used [collaborative filtering](https://en.wikipedia.org/wiki/Collaborative_filtering) to suggest new movies you might like. I wondered, what if you just matched the people with the same movie taste together? What else would they have in common?
+It was originally inspired by a website in the late 90s called [moviecritic.com](https://web.archive.org/web/19970414155329/http://moviecritic.com/), which asked you to rate movies and used [collaborative filtering](https://en.wikipedia.org/wiki/Collaborative_filtering) to suggest new movies you might like. I wondered, what if you just matched the people with the same movie taste together? What else would they have in common?
 
 From there the idea went to "Why focus only on movies? Ask about all sorts of things!"
 
-I build software for a living, but I also write software for fun. This idea has been an ongoing project for going on two decades now. Similarity launched a couple times, but it was never quite right. _Maybe_ this time will be different. 
-
-I want to bring something to the world that is (IMO) more interesting than "swipe left/swipe right".
+This has been an on-and-off project for more than [two decades](https://web.archive.org/web/20010723023420/http://www.similarity.com/). I launched a couple different versions of Similarity over the years, but it was never quite right. _Maybe_ this time will be different.
 
 ## Mini FAQ
 
@@ -32,7 +30,7 @@ I'm hoping that all the other socio-political questions will match you to compat
 
 ### Is this free?
 
-Yes. The system is engineered to run without my attention and scale cheaply. I can afford to keep it going out of pocket for any likely number of users. There are no salaries to pay or VC investors to mollify.
+Yes. The system is engineered to run without my attention and scale cheaply. I can afford to keep it going out of pocket for any likely number of users. There are no salaries to pay or investors to satisfy.
 
 I have ideas for how to pay the internet bill if it ever becomes a problem, but they won't be the usual things dating sites do.
 
@@ -42,4 +40,4 @@ Nothing that I wouldn't want done with my own data. I'm in the database too. Mor
 
 ### Is this vibe coded?
 
-No. Every line of backend code was either written by me or scrutinized by me. I can't let the LLMs have all the fun! That said, I'm more particular about the backend than the frontend. Happy to talk about my tech platform and process if you reach out.
+No. I use AI coding assistants heavily, but every line of code was either written by me or scrutinized by me. Happy to talk about my tech stack and process if anyone cares.
