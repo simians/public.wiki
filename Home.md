@@ -40,4 +40,4 @@ Nothing that I wouldn't want done with my own data. I'm in the database too. Mor
 
 ### Is this vibe coded?
 
-No. I use AI coding assistants heavily, but every line of code was either written by me or scrutinized by me. Happy to talk about my tech stack and process if anyone cares.
+No. I use AI coding assistants, but every line of code was either written by me or scrutinized by me. Happy to talk about my tech stack and process if anyone cares.
