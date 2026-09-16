@@ -1,7 +1,7 @@
-Similarity has been quietly launched.
+Similarity has quietly launched.
 
-Try it out, send me feedback if you know how to get in touch with me. 
+This is the "collect feedback from friends" phase. It's going to feel pretty empty - sorry! Let me know what you think.
 
-Feel free to invite people!
+Of course, feel free to invite people. The hardest part is getting the first hundred profiles.
 
 []
