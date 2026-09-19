@@ -24,7 +24,7 @@ You don't have to; you can pick and choose what you want to make similar. There 
 
 ### I don't see a gender for me?
 
-Do you identify as a woman? Pick woman. Do you identify as a man? Pick man.
+Do you identify more as a woman? Pick woman. Do you identify more as a man? Pick man.
 
 I'm hoping that all the other socio-political questions will match you to compatible people (and avoid matching you to incompatible people), but I don't really know. Gender is complicated. If you have ideas, reach out.
 
