@@ -24,11 +24,9 @@ You don't have to; you can pick and choose what you want to make similar. There 
 
 ### I don't see a gender for me?
 
-I confess that haven't figured this part out yet. I know this is unsatisfying, but the best I have right now is:
+For the moment, go with "It's Complicated". There's probably more work to do here, but we'll only figure that out with a real-world dataset.
 
-_Do you identify more as a woman? Pick woman. Do you identify more as a man? Pick man._
-
-I'm hoping that all the other socio-political questions will match you to compatible people (and avoid matching you to incompatible people), but I don't really know. Gender is complicated. I would like this to be more sophisticated and I'm open to ideas.
+My hope is that other "fuzzy" questions will match you to appropriate people (and exclude inappropriate ones). It was tempting to make gender a slider too, but I think most people want a rigid filter when searching. If you have ideas, I want to hear from you.
 
 ### Is this free?
 
