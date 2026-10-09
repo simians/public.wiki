@@ -26,7 +26,7 @@ You don't have to; you can pick and choose what you want to make similar. There 
 
 For the moment, go with "It's Complicated". There's probably more work to do here, but we'll only figure that out with a real-world dataset.
 
-My hope is that other "fuzzy" questions will match you to appropriate people (and exclude inappropriate ones). It was tempting to make gender a slider too, but I think most people want a rigid filter when searching. If you have ideas, I want to hear from you.
+My hope is that other "fuzzy" questions will match you to appropriate people (and exclude inappropriate ones). It was tempting to make gender a slider, but I think most people want a rigid filter when searching. If you have ideas, I want to hear from you.
 
 ### Is this free?
 
