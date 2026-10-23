@@ -1,12 +1,12 @@
-This is the "collect feedback from friends" phase. It's going to feel pretty empty - sorry! Let me know what you think.
+This site is brand new so it's pretty empty (for now). On the plus side, if you make a public profile, you will be seen!
 
-Of course, feel free to invite people. The hardest part is getting the first few profiles.
+The last round of feedback was super helpful. I'm starting to post links in public places, so expect a slow trickle of new users coming in. If you're one of those... hi!
 
-Some recent changes:
+Some helpful links:
+* A [mini-FAQ](https://github.com/simians/public/wiki).
+* You can email [help@similarity.com](mailto:help@similarity.com)
+* For my fellow geeks, here are the [Github issues](https://github.com/simians/public/issues)
 
-* Added a Dark Mode that automatically follows your system mode.
-* Thumbnails should now center on faces properly.
-* There is now a third gender, "It's Complicated".
-* The onboarding process has been switched around, so you are asked the 10 opinion questions first. Seems more fun that way.
+I'm still figuring out what should go on this Home Page.
 
 []
