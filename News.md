@@ -1,6 +1,4 @@
-This site is brand new so it's pretty empty (for now). On the plus side, if you make your profile public, you will be seen...
-
-The last round of feedback was super helpful. I'm starting to post links in public places, so expect a slow trickle of new users coming in. If you're one of those... hi!
+This site is brand new so it's pretty empty (for now). On the plus side, if you make your profile public, you will be seen!
 
 Some helpful links:
 * A [mini-FAQ](https://github.com/simians/public/wiki).
