@@ -5,6 +5,4 @@ Some helpful links:
 * You can email [help@similarity.com](mailto:help@similarity.com)
 * For my fellow geeks, here are the [Github issues](https://github.com/simians/public/issues)
 
-I'm still figuring out what should go on this Home Page.
-
 []
